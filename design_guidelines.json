@@ -1,0 +1,84 @@
+{
+  "theme_archetype": "Archetype 5: Jewel & Luxury (Swiss Editorial Variant)",
+  "rationale": "The user requested a premium, credible, European professional aesthetic ('Financial Times meets Dieter Rams'). Deep Navy (#0A1628) and White provide high-contrast authority. Gold (#C9A84C) is used sparingly for elegance, avoiding startup neon/flashiness. The typography pairs a sophisticated serif (Cormorant Garamond) for large editorial statements with a clean humanist sans (Outfit) for high legibility and precision.",
+  "colors": {
+    "primary_navy": "#0A1628",
+    "accent_gold": "#C9A84C",
+    "background_dark": "#0A1628",
+    "background_light": "#FFFFFF",
+    "background_alt": "#F8FAFC",
+    "surface_glass_dark": "rgba(10, 22, 40, 0.75)",
+    "surface_glass_light": "rgba(255, 255, 255, 0.8)",
+    "text_primary_on_dark": "#FFFFFF",
+    "text_secondary_on_dark": "#94A3B8",
+    "text_primary_on_light": "#0A1628",
+    "text_secondary_on_light": "#475569",
+    "border_subtle_dark": "rgba(255, 255, 255, 0.1)",
+    "border_subtle_light": "rgba(10, 22, 40, 0.1)"
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Cormorant Garamond', serif",
+      "body": "'Outfit', sans-serif"
+    },
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl font-light tracking-tight text-balance",
+      "h2": "text-3xl md:text-4xl lg:text-5xl font-light tracking-tight",
+      "h3": "text-xl md:text-2xl font-medium tracking-normal",
+      "h4": "text-lg font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-balance",
+      "overline": "text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A84C]"
+    },
+    "rules": "Never center body text. Use left-alignment for paragraphs. Headings can be centered in full-width sections. H1 and large quotes MUST use Cormorant Garamond. UI elements (buttons, badges, nav) MUST use Outfit."
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous whitespace. 'Dieter Rams' minimalism—only essential elements. Asymmetry for interest.",
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "grid_system": "Bento-style or 12-column CSS Grid. Avoid generic 3-column equal cards; prefer 2-column asymmetric layouts (e.g., 4-col + 8-col)."
+  },
+  "components": {
+    "navigation": "Sticky top, surface_glass_light or dark (depending on background). Minimalist links. Primary CTA as an outlined button with gold accent.",
+    "hero": "Deep Navy background. Layout: Two-column. Left: Editorial typography (Overline, H1, Tagline, CTAs). Right: Circular profile photo with a subtle 1px solid or dashed Gold ring. Lazy load photo.",
+    "buttons": {
+      "primary": "bg-[#C9A84C] text-[#0A1628] hover:bg-[#B3933E] rounded-none px-6 py-3 font-medium transition-colors",
+      "secondary": "border border-[#C9A84C] text-[#C9A84C] hover:bg-[#C9A84C] hover:text-[#0A1628] rounded-none px-6 py-3 transition-colors",
+      "ghost": "text-[#C9A84C] hover:text-[#B3933E] underline-offset-4 hover:underline"
+    },
+    "badges": "Skills grid should use minimalist outline badges: border border-border_subtle_light px-3 py-1 text-sm rounded-full.",
+    "timeline": "Vertical left border (1px solid border_subtle_light). Nodes marked by a small gold dot. High typographic contrast between Job Title (Outfit medium) and Company (Outfit light).",
+    "cards": {
+      "case_studies": "Editorial feel. No drop shadows. 1px solid border. Top half: subtle contextual image or solid Navy block. Bottom half: Challenge / Approach / Outcome structured text.",
+      "services": "Clean, flat backgrounds (background_alt). Emphasis on typography. Action button triggers a Shadcn Dialog (Intake Form)."
+    },
+    "forms": "Use Shadcn Form/Input/Textarea primitives. Minimalist styling: bottom border only or very subtle 1px complete border. Focus state: ring-[#C9A84C]."
+  },
+  "interactions": {
+    "hover": "Subtle -translate-y-1 on cards. Button colors invert.",
+    "scroll": "Smooth scrolling via Lenis. Subtle fade-in-up (Framer Motion) for sections, no heavy spring physics."
+  },
+  "testing": "All interactive elements MUST have data-testid attributes (e.g., data-testid='hero-cta-button', data-testid='service-book-sprint').",
+  "media_urls": {
+    "profile_photo": {
+      "url": "https://customer-assets.emergentagent.com/job_randheer-product/artifacts/glgpnol3_Randheer%20Head%20Shot.jpg",
+      "description": "Randheer's headshot for the Hero section.",
+      "usage": "Use as a large circular image in the hero with a gold ring."
+    },
+    "case_study_1": {
+      "url": "https://images.pexels.com/photos/6949494/pexels-photo-6949494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Senior executives in modern boardroom.",
+      "usage": "Thumbnail for Case Study 1"
+    },
+    "case_study_2": {
+      "url": "https://images.unsplash.com/photo-1769771744699-7b73a101b318?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMGV4ZWN1dGl2ZSUyMGJvYXJkcm9vbXxlbnwwfHx8fDE3NzY1OTIxOTd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Elegant dining/meeting room.",
+      "usage": "Thumbnail for Case Study 2"
+    },
+    "background_texture": {
+      "url": "https://images.pexels.com/photos/15031760/pexels-photo-15031760.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Rotterdam Erasmus Bridge.",
+      "usage": "Use selectively as a heavily darkened/blurred background texture (opacity-10) in the contact or footer section if needed."
+    }
+  },
+  "seo_and_schema": "Include JSON-LD Person schema in the <head> mapping Randheer Ponnamkunnath, jobTitle: Senior Product Leader. Semantic HTML throughout (header, main, section, article, footer)."
+}
