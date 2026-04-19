@@ -1,34 +1,35 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
-}
-
-.App-header {
-    background-color: #0f0f10;
+/* Component-specific styles for Randheer's personal brand site */
+.App {
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+    background: #ffffff;
 }
 
-.App-link {
-    color: #61dafb;
+/* Timeline vertical line */
+.timeline-rail {
+    position: absolute;
+    left: 11px;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: rgba(10, 22, 40, 0.12);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.timeline-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 9999px;
+    background: var(--brand-gold);
+    box-shadow: 0 0 0 4px rgba(201, 168, 76, 0.15);
+}
+
+/* Pricing card emphasized state */
+.pricing-featured {
+    position: relative;
+}
+.pricing-featured::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--brand-gold);
+    pointer-events: none;
 }
