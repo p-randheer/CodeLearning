@@ -13,13 +13,13 @@ const CATEGORIES = [
     },
     {
         id: "digital-transformation",
-        title: "Digital Transformation",
+        title: "Product Transformation",
         items: [
             "Platform Re-architecture",
             "Legacy Modernisation",
             "B2B SaaS",
-            "AI/ML Integration",
-            "LegalTech",
+            "AI / ML Integration",
+            "AI Product Innovation",
         ],
     },
     {

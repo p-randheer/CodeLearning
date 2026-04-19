@@ -34,13 +34,13 @@ export default function About() {
                             className="text-lg md:text-xl leading-relaxed text-ink/80 font-sans-brand"
                         >
                             With over 15 years of experience spanning{" "}
-                            <span className="text-ink font-medium">product management</span>,{" "}
-                            <span className="text-ink font-medium">digital transformation</span> and{" "}
-                            <span className="text-ink font-medium">innovation leadership</span>, I've
-                            built and scaled B2B SaaS products across the legal, regulatory and
-                            professional-services sectors. At Wolters Kluwer, I led the
-                            transformation of a legacy research platform into a modern, AI-ready
-                            LegalTech product suite — taking it from concept to{" "}
+                            <span className="text-ink font-medium">product leadership</span>,{" "}
+                            <span className="text-ink font-medium">AI-driven innovation</span> and{" "}
+                            <span className="text-ink font-medium">product transformation</span>, I've
+                            built and scaled B2B SaaS products across multiple industries. Currently
+                            at Wolters Kluwer, I lead the transformation of a legacy research
+                            platform into a modern, AI-ready product suite — taking it from concept
+                            to{" "}
                             <span className="text-ink font-medium">10,000+ daily active users</span>{" "}
                             across the Netherlands.
                         </p>

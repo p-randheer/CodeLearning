@@ -3,10 +3,10 @@ import { ArrowUpRight } from "lucide-react";
 const POSTS = [
     {
         id: "post1",
-        title: "From legacy research tool to modern LegalTech — a product playbook",
+        title: "From legacy tool to AI-ready product — a transformation playbook",
         excerpt:
-            "Lessons from replatforming a flagship research product into an AI-ready suite — and the strategic calls that made the difference.",
-        category: "LegalTech",
+            "Lessons from replatforming a flagship B2B product into an AI-ready suite — and the strategic calls that made the difference.",
+        category: "AI & Transformation",
     },
     {
         id: "post2",

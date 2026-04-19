@@ -133,13 +133,13 @@ export default function Experience() {
                             data-testid="experience-heading"
                             className="font-serif-display font-light text-4xl md:text-5xl leading-tight text-ink"
                         >
-                            Building LegalTech,
+                            Leading product,
                             <br />
-                            <span className="italic text-[#C9A84C]">scaling transformation.</span>
+                            <span className="italic text-[#C9A84C]">scaling transformation with AI.</span>
                         </h2>
                         <p className="mt-6 text-ink/65 font-sans-brand max-w-sm">
-                            A 15-year journey across product management, digital transformation and
-                            innovation leadership in B2B SaaS and regulated industries.
+                            A 15-year journey across product leadership, AI-driven innovation and
+                            large-scale product transformation in B2B SaaS.
                         </p>
                     </div>
 

@@ -41,7 +41,7 @@ export default function Hero() {
                             data-testid="hero-subtitle"
                             className="fade-up fade-up-delay-2 mt-6 text-slate-300 font-sans-brand text-sm md:text-base tracking-[0.2em] uppercase"
                         >
-                            Digital Transformation Expert · LegalTech Innovator
+                            Product Leader · AI Innovator · Product Transformation
                         </p>
 
                         <p

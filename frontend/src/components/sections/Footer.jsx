@@ -13,8 +13,8 @@ export default function Footer() {
                         "Turning product complexity into customer value."
                     </div>
                     <p className="mt-6 text-slate-400 max-w-md leading-relaxed">
-                        Randheer Ponnamkunnath — Senior Product Leader, Digital Transformation
-                        Expert and LegalTech Innovator based in Rotterdam, available globally for
+                        Randheer Ponnamkunnath — Senior Product Leader, AI Innovator and Product
+                        Transformation expert based in Rotterdam, available globally for
                         consulting, coaching and mentoring.
                     </p>
                 </div>
@@ -85,7 +85,7 @@ export default function Footer() {
                         Netherlands
                     </div>
                     <div className="tracking-[0.2em] uppercase">
-                        Product Strategy · LegalTech · B2B SaaS
+                        Product Leadership · AI Innovation · Transformation
                     </div>
                 </div>
             </div>
